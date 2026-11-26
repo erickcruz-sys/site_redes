@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modbus | Redes de Computadores</title>
+  <link rel="stylesheet" href="../../../src/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar">
+      <a class="brand" href="../../../index.html">Redes de Computadores</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+        <span class="bars"><span></span><span></span><span></span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a class="nav-link" href="../../../index.html">Início</a>
+        <details class="nav-dropdown">
+          <summary>Redes Locais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-locais/ethernet.html">Ethernet</a>
+            <a href="../../../src/html/redes-locais/wifi.html">Wi-Fi</a>
+            <a href="../../../src/html/redes-locais/fibra-optica.html">Fibra Óptica</a>
+          </div>
+        </details>
+        <details class="nav-dropdown">
+          <summary>Redes Industriais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-industriais/profinet.html">Profinet</a>
+            <a href="../../../src/html/redes-industriais/modbus.html">Modbus</a>
+            <a href="../../../src/html/redes-industriais/profibus.html">Profibus</a>
+          </div>
+        </details>
+        <a class="nav-link" href="../../../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../../../index.html">Início</a><span>/</span>
+      <a href="../../../src/html/redes-industriais/index.html">Redes Industriais</a><span>/</span>
+      <span>Modbus</span>
+    </nav>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <span class="eyebrow">Redes Industriais</span>
+        <h1>Modbus</h1>
+        <p class="subtitle">Protocolo simples e aberto, criado em 1979 para CLPs.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner two-col">
+        <div>
+          <h2>Conceito e Aplicação</h2>
+          <p>Modbus funciona no modelo mestre/escravo: o mestre pergunta e o escravo responde, lendo ou escrevendo registradores.</p>
+          <ul class="feature-list">
+            <li>Versões RTU (serial RS-485) e TCP (Ethernet)</li>
+            <li>Protocolo aberto e sem royalties</li>
+            <li>Endereçamento por registradores</li>
+            <li>Sem segurança nativa</li>
+          </ul>
+        </div>
+
+        <div class="media-slot">
+ <img src="../../../src/img/redes-industriais/modbus.jpg" alt=" Imagem: src/img/redes-industriais/modbus.jpg">
+        </div>
+
+
+      </div>
+    </section>
+    <section class="section surface">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Detalhes</span>
+          <h2>Informações Complementares</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card info-card"><h4>Funcionamento</h4><p>O mestre envia um pedido com endereço do escravo, código de função e registradores; o escravo devolve os valores ou uma confirmação.</p></div>
+          <div class="card info-card"><h4>Aplicações</h4><p>Medidores de energia, inversores, sensores e integração entre sistemas de fabricantes diferentes.</p></div>
+          <div class="card info-card"><h4>Vantagens</h4><p>Fácil de implementar e compatível com milhares de equipamentos.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Mercado</span>
+          <h2>Empresas</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card company-card">
+            <span class="company-name">Schneider Electric</span>
+            <p>Herdeira da marca Modicon, criadora do protocolo.</p>
+          </div>
+          <div class="card company-card">
+            <span class="company-name">Siemens</span>
+            <p>Suporta Modbus em vários produtos.</p>
+          </div>
+          <div class="card company-card">
+            <span class="company-name">WEG</span>
+            <p>Inversores e soft-starters com Modbus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="brand-small">Redes de Computadores</span>
+      <span class="footer-meta">&copy; 2026 Redes de Computadores — Projeto acadêmico. Desenvolvido por <strong>Erick Cruz</strong>.</span>
+    </div>
+  </footer>
+</body>
+</html>

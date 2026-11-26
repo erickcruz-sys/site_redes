@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ethernet | Redes de Computadores</title>
+  <link rel="stylesheet" href="../../../src/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar">
+      <a class="brand" href="../../../index.html">Redes de Computadores</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+        <span class="bars"><span></span><span></span><span></span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a class="nav-link" href="../../../index.html">Início</a>
+        <details class="nav-dropdown">
+          <summary>Redes Locais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-locais/ethernet.html">Ethernet</a>
+            <a href="../../../src/html/redes-locais/wifi.html">Wi-Fi</a>
+            <a href="../../../src/html/redes-locais/fibra-optica.html">Fibra Óptica</a>
+          </div>
+        </details>
+        <details class="nav-dropdown">
+          <summary>Redes Industriais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-industriais/profinet.html">Profinet</a>
+            <a href="../../../src/html/redes-industriais/modbus.html">Modbus</a>
+            <a href="../../../src/html/redes-industriais/profibus.html">Profibus</a>
+          </div>
+        </details>
+        <a class="nav-link" href="../../../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../../../index.html">Início</a><span>/</span>
+      <a href="../../../src/html/redes-locais/index.html">Redes Locais</a><span>/</span>
+      <span>Ethernet</span>
+    </nav>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <span class="eyebrow">Redes Locais</span>
+        <h1>Ethernet</h1>
+        <p class="subtitle">Padrão cabeado mais usado em redes locais (IEEE 802.3).</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner two-col">
+        <div>
+          <h2>Conceito e Aplicação</h2>
+          <p>Ethernet define como dispositivos trocam quadros de dados por cabo de par trançado ou fibra, usando switches para conectar os equipamentos.</p>
+          <ul class="feature-list">
+            <li>Velocidades de 100 Mbps a 100 Gbps</li>
+            <li>Topologia em estrela com switch</li>
+            <li>Cabo par trançado até 100 m por lance</li>
+            <li>Base da maioria das redes industriais modernas</li>
+          </ul>
+        </div>
+
+        <div class="media-slot">
+       <img src="../../../src/img/redes-locais/ethernet.png" alt="Imagem: src/img/redes-locais/ethernet.png"> 
+        </div>
+
+      </div>
+    </section>
+    <section class="section surface">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Detalhes</span>
+          <h2>Informações Complementares</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card info-card"><h4>Funcionamento</h4><p>Cada dispositivo tem um endereço MAC; o switch aprende esses endereços e encaminha os quadros só para a porta de destino.</p></div>
+          <div class="card info-card"><h4>Aplicações</h4><p>Redes de escritório, data centers, câmeras IP e conexão de computadores a roteadores.</p></div>
+          <div class="card info-card"><h4>Vantagens</h4><p>Barata, padronizada, fácil de expandir e compatível com quase tudo.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Mercado</span>
+          <h2>Empresas</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card company-card">
+            <span class="company-name">Cisco</span>
+            <p>Líder em switches e roteadores corporativos.</p>
+          </div>
+          <div class="card company-card">
+            <span class="company-name">Intel</span>
+            <p>Fabrica placas e controladoras de rede.</p>
+          </div>
+          <div class="card company-card">
+            <span class="company-name">TP-Link</span>
+            <p>Equipamentos de rede para uso doméstico e pequenas empresas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="brand-small">Redes de Computadores</span>
+      <span class="footer-meta">&copy; 2026 Redes de Computadores — Projeto acadêmico. Desenvolvido por <strong>Erick Cruz</strong>.</span>
+    </div>
+  </footer>
+</body>
+</html>
