@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora IP | Redes de Computadores</title>
+  <link rel="stylesheet" href="../../../src/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="../../../src/js/calculadora-ip.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar">
+      <a class="brand" href="../../../index.html">Redes de Computadores</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+        <span class="bars"><span></span><span></span><span></span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a class="nav-link" href="../../../index.html">Início</a>
+        <details class="nav-dropdown">
+          <summary>Redes Locais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-locais/ethernet.html">Ethernet</a>
+            <a href="../../../src/html/redes-locais/wifi.html">Wi-Fi</a>
+            <a href="../../../src/html/redes-locais/fibra-optica.html">Fibra Óptica</a>
+          </div>
+        </details>
+        <details class="nav-dropdown">
+          <summary>Redes Industriais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-industriais/profinet.html">Profinet</a>
+            <a href="../../../src/html/redes-industriais/modbus.html">Modbus</a>
+            <a href="../../../src/html/redes-industriais/profibus.html">Profibus</a>
+            <a href="../../../src/html/redes-industriais/asi.html">AS-i</a>
+          </div>
+        </details>
+        <a class="nav-link" href="../../../src/html/ferramentas/calculadora-ip.html">Calculadora IP</a>
+        <a class="nav-link" href="../../../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../../../index.html">Início</a><span>/</span><span>Calculadora IP</span>
+    </nav>
+    <section class="page-hero compact">
+      <div class="page-hero-inner">
+        <span class="eyebrow">Ferramentas</span>
+        <h1>Calculadora de endereços IP</h1>
+        <p class="subtitle">Digite em qualquer campo e os outros se atualizam. A conversão funciona nos dois sentidos.</p>
+      </div>
+    </section>
+    <section class="section" id="ipv4">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">IPv4</span>
+          <h2>IPv4 (32 bits)</h2>
+          <p>Quatro números de 0 a 255 separados por ponto. Cada número ocupa 8 bits.</p>
+        </div>
+        <div class="calc" data-calc="ipv4">
+          <div class="calc-field">
+            <label for="v4-dec">Endereço (decimal pontuado)</label>
+            <input id="v4-dec" data-f="dec" type="text" autocomplete="off" spellcheck="false" placeholder="192.168.0.1">
+            <span class="calc-error" data-e="dec" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v4-bin">Binário</label>
+            <input id="v4-bin" data-f="bin" type="text" autocomplete="off" spellcheck="false" placeholder="11000000.10101000.00000000.00000001">
+            <span class="calc-error" data-e="bin" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v4-int">Número inteiro</label>
+            <input id="v4-int" data-f="int" type="text" autocomplete="off" spellcheck="false" placeholder="3232235521">
+            <span class="calc-error" data-e="int" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v4-hex">Hexadecimal</label>
+            <input id="v4-hex" data-f="hex" type="text" autocomplete="off" spellcheck="false" placeholder="0xC0A80001">
+            <span class="calc-error" data-e="hex" role="alert"></span>
+          </div>
+          <button type="button" class="btn btn-secondary" data-clear>Limpar campos</button>
+        </div>
+      </div>
+    </section>
+    <section class="section surface" id="ipv6">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">IPv6</span>
+          <h2>IPv6 (128 bits)</h2>
+          <p>Oito grupos de 16 bits em hexadecimal. Aceita a forma abreviada com :: para sequências de zeros.</p>
+        </div>
+        <div class="calc" data-calc="ipv6">
+          <div class="calc-field">
+            <label for="v6-short">Endereço (abreviado)</label>
+            <input id="v6-short" data-f="short" type="text" autocomplete="off" spellcheck="false" placeholder="2001:db8::1">
+            <span class="calc-error" data-e="short" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v6-full">Endereço (completo)</label>
+            <input id="v6-full" data-f="full" type="text" autocomplete="off" spellcheck="false" placeholder="2001:0db8:0000:0000:0000:0000:0000:0001">
+            <span class="calc-error" data-e="full" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v6-bin">Binário (8 grupos de 16 bits)</label>
+            <input id="v6-bin" data-f="bin" type="text" autocomplete="off" spellcheck="false" placeholder="0010000000000001:0000110110111000:...">
+            <span class="calc-error" data-e="bin" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v6-int">Número inteiro</label>
+            <input id="v6-int" data-f="int" type="text" autocomplete="off" spellcheck="false" placeholder="42540766411282592856903984951653826561">
+            <span class="calc-error" data-e="int" role="alert"></span>
+          </div>
+          <div class="calc-field">
+            <label for="v6-hex">Hexadecimal</label>
+            <input id="v6-hex" data-f="hex" type="text" autocomplete="off" spellcheck="false" placeholder="0x20010DB8000000000000000000000001">
+            <span class="calc-error" data-e="hex" role="alert"></span>
+          </div>
+          <button type="button" class="btn btn-secondary" data-clear>Limpar campos</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="brand-small">Redes de Computadores</span>
+      <span class="footer-meta">&copy; 2026 Redes de Computadores — Projeto acadêmico. Desenvolvido por <strong>Erick Cruz</strong>.</span>
+    </div>
+  </footer>
+</body>
+</html>

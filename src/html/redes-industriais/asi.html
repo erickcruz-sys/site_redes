@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AS-i | Redes de Computadores</title>
+  <link rel="stylesheet" href="../../../src/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar">
+      <a class="brand" href="../../../index.html">Redes de Computadores</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+        <span class="bars"><span></span><span></span><span></span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a class="nav-link" href="../../../index.html">Início</a>
+        <details class="nav-dropdown">
+          <summary>Redes Locais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-locais/ethernet.html">Ethernet</a>
+            <a href="../../../src/html/redes-locais/wifi.html">Wi-Fi</a>
+            <a href="../../../src/html/redes-locais/fibra-optica.html">Fibra Óptica</a>
+          </div>
+        </details>
+        <details class="nav-dropdown">
+          <summary>Redes Industriais</summary>
+          <div class="dropdown-panel">
+            <a href="../../../src/html/redes-industriais/profinet.html">Profinet</a>
+            <a href="../../../src/html/redes-industriais/modbus.html">Modbus</a>
+            <a href="../../../src/html/redes-industriais/profibus.html">Profibus</a>
+            <a href="../../../src/html/redes-industriais/asi.html">AS-i</a>
+          </div>
+        </details>
+        <a class="nav-link" href="../../../src/html/ferramentas/calculadora-ip.html">Calculadora IP</a>
+        <a class="nav-link" href="../../../index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <nav class="breadcrumb">
+      <a href="../../../index.html">Início</a><span>/</span>
+      <a href="../../../src/html/redes-industriais/index.html">Redes Industriais</a><span>/</span>
+      <span>AS-i</span>
+    </nav>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <span class="eyebrow">Redes Industriais</span>
+        <h1>AS-i</h1>
+        <p class="subtitle">Actuator Sensor Interface: um só cabo para dados e energia de sensores e atuadores simples.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner two-col">
+        <div>
+          <h2>Conceito e Aplicação</h2>
+          <p>A AS-i fica no nível mais baixo da automação. Ela substitui o feixe de fios que ligaria cada sensor e atuador ao CLP por um único cabo, que leva os dados e a alimentação ao mesmo tempo.</p>
+          <ul class="feature-list">
+            <li>Cabo amarelo de 2 condutores, com formato que impede inverter a polaridade</li>
+            <li>Módulos prendem no cabo e furam o isolamento, sem descascar fio</li>
+            <li>Um mestre (no CLP) conversa com os escravos, que são os módulos de sensores e atuadores</li>
+            <li>Foco em sinais liga/desliga (binários)</li>
+          </ul>
+        </div>
+        <div class="media-slot">
+          <img src="../../../src/img/redes-industriais/asi_rede.png" alt="Diagrama de uma rede AS-i: mestre no CLP, cabo amarelo e módulos laranja com sensores">
+        </div>
+      </div>
+    </section>
+    <section class="section surface">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Detalhes</span>
+          <h2>Informações Complementares</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card info-card"><h4>Funcionamento</h4><p>O mestre consulta os escravos um por um, em ciclo, lendo as entradas e escrevendo as saídas. Cada escravo tem um endereço próprio e troca poucos bits por vez.</p></div>
+          <div class="card info-card"><h4>Aplicações</h4><p>Esteiras, linhas de embalagem, elevadores e máquinas com muitos sensores de fim de curso, botões e válvulas.</p></div>
+          <div class="card info-card"><h4>Vantagens</h4><p>Instalação rápida, pouca fiação, fácil de ampliar e com opção de segurança (AS-i Safety) no mesmo cabo.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Ficha técnica</span>
+          <h2>Resumo técnico</h2>
+          <p>Valores típicos da especificação; confira o manual do fabricante antes de projetar.</p>
+        </div>
+        <div class="grid grid-2">
+          <div class="card info-card"><h4>Estrutura física</h4><p>Cabo perfilado de 2 condutores sem blindagem. Aceita topologia em linha, árvore, estrela ou anel, e não precisa de resistor de terminação.</p></div>
+          <div class="card info-card"><h4>Sinal e alimentação</h4><p>Dados e energia viajam no mesmo par. Uma fonte AS-i própria, de cerca de 30 V DC, alimenta a rede. Atuadores mais potentes usam um cabo auxiliar de 24 V.</p></div>
+          <div class="card info-card"><h4>Acesso ao meio</h4><p>Mestre-escravo com varredura cíclica. Cada escravo troca 4 bits de dados por ciclo; até 31 escravos na versão 2.0 e até 62 na 2.1.</p></div>
+          <div class="card info-card"><h4>Desempenho</h4><p>Ciclo de cerca de 5 ms com 31 escravos, o que torna a rede determinística. Alcance de 100 m por segmento, estendido com repetidores. Nível: sensores e atuadores.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="section surface">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Mercado</span>
+          <h2>Empresas</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card company-card">
+            <span class="company-name">Siemens</span>
+            <p>Mestres AS-i para CLPs e módulos de campo.</p>
+          </div>
+          <div class="card company-card">
+            <span class="company-name">Pepperl+Fuchs</span>
+            <p>Módulos e sensores com interface AS-i.</p>
+          </div>
+          <div class="card company-card">
+            <span class="company-name">Bihl+Wiedemann</span>
+            <p>Especialista em gateways e AS-i Safety.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="brand-small">Redes de Computadores</span>
+      <span class="footer-meta">&copy; 2026 Redes de Computadores — Projeto acadêmico. Desenvolvido por <strong>Erick Cruz</strong>.</span>
+    </div>
+  </footer>
+</body>
+</html>
