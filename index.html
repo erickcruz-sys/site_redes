@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início | Redes de Computadores</title>
+  <link rel="stylesheet" href="src/css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar">
+      <a class="brand" href="index.html">Redes de Computadores</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle" aria-label="Abrir menu">
+        <span class="bars"><span></span><span></span><span></span></span>
+      </label>
+      <nav class="nav-menu" aria-label="Navegação principal">
+        <a class="nav-link" href="index.html">Início</a>
+        <details class="nav-dropdown">
+          <summary>Redes Locais</summary>
+          <div class="dropdown-panel">
+            <a href="src/html/redes-locais/ethernet.html">Ethernet</a>
+            <a href="src/html/redes-locais/wifi.html">Wi-Fi</a>
+            <a href="src/html/redes-locais/fibra-optica.html">Fibra Óptica</a>
+          </div>
+        </details>
+        <details class="nav-dropdown">
+          <summary>Redes Industriais</summary>
+          <div class="dropdown-panel">
+            <a href="src/html/redes-industriais/profinet.html">Profinet</a>
+            <a href="src/html/redes-industriais/modbus.html">Modbus</a>
+            <a href="src/html/redes-industriais/profibus.html">Profibus</a>
+            <a href="src/html/redes-industriais/asi.html">AS-i</a>
+          </div>
+        </details>
+        <a class="nav-link" href="src/html/ferramentas/calculadora-ip.html">Calculadora IP</a>
+        <a class="nav-link" href="index.html#video">Vídeo</a>
+        <a class="nav-link" href="index.html#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="eyebrow">Projeto acadêmico</span>
+        <h1>Redes de Computadores</h1>
+        <p class="lead">Pesquisa organizada sobre as tecnologias e protocolos de rede: conceito, funcionamento, aplicações e fabricantes.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="src/html/redes-locais/index.html">Explorar Redes Locais</a>
+          <a class="btn btn-secondary" href="src/html/redes-industriais/index.html">Explorar Redes Industriais</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="redes-locais">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Catálogo</span>
+          <h2>Redes Locais</h2>
+          <p>Tecnologias que conectam dispositivos dentro de um prédio ou campus.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card" href="src/html/redes-locais/ethernet.html">
+            <span class="index">01</span>
+            <h3>Ethernet</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+          <a class="card" href="src/html/redes-locais/wifi.html">
+            <span class="index">02</span>
+            <h3>Wi-Fi</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+          <a class="card" href="src/html/redes-locais/fibra-optica.html">
+            <span class="index">03</span>
+            <h3>Fibra Óptica</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="redes-industriais">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Catálogo</span>
+          <h2>Redes Industriais</h2>
+          <p>Protocolos que ligam CLPs, sensores, drives e IHMs no chão de fábrica.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card" href="src/html/redes-industriais/profinet.html">
+            <span class="index">01</span>
+            <h3>Profinet</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+          <a class="card" href="src/html/redes-industriais/modbus.html">
+            <span class="index">02</span>
+            <h3>Modbus</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+          <a class="card" href="src/html/redes-industriais/profibus.html">
+            <span class="index">03</span>
+            <h3>Profibus</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+          <a class="card" href="src/html/redes-industriais/asi.html">
+            <span class="index">04</span>
+            <h3>AS-i</h3>
+            <span class="card-link">Ver detalhes &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="ferramentas">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Ferramentas</span>
+          <h2>Calculadora de endereços IP</h2>
+          <p>Converta endereços entre formato pontuado, binário, decimal e hexadecimal.</p>
+        </div>
+        <div class="grid grid-3">
+          <a class="card" href="src/html/ferramentas/calculadora-ip.html#ipv4">
+            <h3>IPv4</h3>
+            <p>Endereço de 32 bits, como 192.168.0.1.</p>
+            <span class="card-link">Abrir calculadora &rarr;</span>
+          </a>
+          <a class="card" href="src/html/ferramentas/calculadora-ip.html#ipv6">
+            <h3>IPv6</h3>
+            <p>Endereço de 128 bits, como 2001:db8::1.</p>
+            <span class="card-link">Abrir calculadora &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="video">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Vídeo</span>
+          <h2>Vídeo do projeto</h2>
+          <p>Apresentação em vídeo sobre redes locais e industriais.</p>
+        </div>
+        <div class="video-wrapper">
+          <iframe src="https://www.youtube.com/embed/xLuGvTfKO7Y" title="Vídeo do projeto Redes de Computadores" loading="lazy" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="eyebrow">Contato</span>
+          <h2>Sobre mim</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card">
+            <h3>Erick Cruz</h3>
+            <div class="social-links">
+              <a href="mailto:erick.cruz.contato@gmail.com" class="social-icon gmail"><i class="fa-solid fa-envelope"></i> E-mail</a><br>
+              <a href="https://github.com/erickcruz-sys" target="_blank" rel="noopener noreferrer" class="social-icon github"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="brand-small">Redes de Computadores</span>
+      <span class="footer-meta">&copy; 2026 Redes de Computadores — Projeto acadêmico. Desenvolvido por <strong>Erick Cruz</strong>.</span>
+    </div>
+  </footer>
+</body>
+</html>
